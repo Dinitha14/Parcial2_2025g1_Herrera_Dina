@@ -1,0 +1,171 @@
+/* Futuristic Neon Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;600;800&display=swap');
+
+:root {
+    --neon-cyan: #ee8122;
+    --neon-purple: #a78bfa;
+    --neon-pink: #f033b7;
+    --neon-blue: #60a5fa;
+    --bg-900: #05070d;
+    --bg-800: #0b1020;
+    --text-100: #e5e7eb;
+
+    /* Legacy vars kept for compatibility */
+    --gradient-start: #7c3aed;
+    --gradient-end: #06b6d4;
+}
+
+body {
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(124, 58, 237, 0.15), transparent 60%),
+                radial-gradient(900px 500px at 90% 10%, rgba(6, 182, 212, 0.12), transparent 60%),
+                linear-gradient(180deg, #0b1020 0%, var(--bg-900) 100%);
+    color: var(--text-100);
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    scroll-behavior: smooth;
+}
+
+/* Navbar glassmorphism */
+.navbar {
+    background: rgba(11, 159, 223, 0.47) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.navbar .navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    color: #cbd5e1 !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--neon-cyan) !important;
+    text-shadow: 0 0 8px rgba(34, 211, 238, 0.6);
+}
+
+/* Hero gradient title */
+.display-5,
+.h1, h1, h2, .h2, h3, .h3 {
+    background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple), var(--neon-pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+#creamos{
+    background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple), var(--neon-pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: black solid;
+}
+#mision .h5,h2,li,p1{
+    color: black;
+}
+
+
+
+/* Banner gradient card */
+.banner-gradient {
+    background: conic-gradient(from 180deg at 50% 50%, var(--neon-cyan), var(--neon-purple), var(--neon-pink), var(--neon-blue), var(--neon-cyan));
+    box-shadow: 0 10px 30px rgba(6, 182, 212, 0.25);
+}
+
+/* Cards with glass effect */
+.card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(124, 58, 237, 0.35);
+    box-shadow: 0 18px 40px rgba(124, 58, 237, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+
+.card .card-title {
+    color: #f4f6f3;
+}
+
+.card .card-text,
+.text-secondary {
+    color: #f9f9f9 !important;
+}
+
+/* Buttons with neon glow */
+.btn-primary {
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
+    border: 0;
+    color: #001018;
+    box-shadow: 0 8px 20px rgba(34, 211, 238, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 10px 28px rgba(96, 165, 250, 0.45), 0 0 12px rgba(34, 211, 238, 0.45);
+}
+
+/* Sections */
+.bg-light {
+    background-color: #0a1227 !important;
+}
+
+.border-bottom {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Footer */
+footer {
+    background: #0a0f1e;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    color: #c7d2fe;
+}
+
+footer a { color: #94a3b8; }
+footer a:hover { color: var(--neon-purple); text-shadow: 0 0 8px rgba(167, 139, 250, 0.5); }
+
+/* Images */
+img.rounded.shadow,
+.card-img-top {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 20px rgba(96, 165, 250, 0.18);
+}
+
+/* Animations via Animate.css + IntersectionObserver */
+.animate-on-scroll {
+    opacity: 0;
+}
+
+.animate-on-scroll.animate__animated {
+    opacity: 1;
+}
+
+/* Utilidades */
+.shadow-soft {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Keep your custom sizing helpers */
+.container img {
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.container2 img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* evita huecos o overflow por imágenes */
+.container4 {
+    overflow-x: hidden;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+  
